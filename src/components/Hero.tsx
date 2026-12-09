@@ -26,7 +26,7 @@ export function Hero() {
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         >
           <h1 className="font-display text-[clamp(2.75rem,8vw,5.75rem)] leading-[0.95] tracking-tight text-ivory">
-            Windermere Cleaning
+            Luxury House Cleaning in Windermere, FL
           </h1>
         </motion.div>
 

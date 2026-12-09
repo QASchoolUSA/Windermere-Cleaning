@@ -17,18 +17,21 @@ export async function generateMetadata({
   const service = params.service ? getServiceBySlug(params.service) : undefined;
 
   if (service) {
-    return createPageMetadata({
-      title: `${service.name} Quote & Book Online`,
-      description: `Get an instant ${service.name.toLowerCase()} estimate for Windermere, FL homes and apartments. Review scope details, then book online with Windermere Cleaning.`,
-      path: "/book",
-      image: "/images/book-atelier.jpg",
-      keywords: [
-        `${service.name} quote Windermere FL`,
-        `book ${service.name.toLowerCase()} Windermere`,
-        "online cleaning estimate Florida",
-        ...service.keywords.slice(0, 2),
-      ],
-    });
+    return {
+      ...createPageMetadata({
+        title: `${service.name} Quote & Book Online`,
+        description: `Get an instant ${service.name.toLowerCase()} estimate for Windermere, FL homes and apartments. Review scope details, then book online with Windermere Cleaning.`,
+        path: "/book",
+        image: "/images/book-atelier.jpg",
+        keywords: [
+          `${service.name} quote Windermere FL`,
+          `book ${service.name.toLowerCase()} Windermere`,
+          "online cleaning estimate Florida",
+          ...service.keywords.slice(0, 2),
+        ],
+      }),
+      robots: { index: false, follow: true },
+    };
   }
 
   return createPageMetadata({

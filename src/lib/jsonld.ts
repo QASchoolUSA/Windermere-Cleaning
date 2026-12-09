@@ -6,7 +6,7 @@ export function localBusinessJsonLd() {
   const rootUrl = absoluteUrl("/");
   return {
     "@context": "https://schema.org",
-    "@type": ["HomeAndConstructionBusiness", "CleaningService"],
+    "@type": ["HomeAndConstructionBusiness", "CleaningService", "LocalBusiness"],
     "@id": `${rootUrl}#business`,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
